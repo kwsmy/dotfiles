@@ -1,0 +1,3 @@
+.chezmoi.toml.tmpl linguist-language=TOML
+.chezmoiignore linguist-language=Ignore-List
+dot_gitconfig.tmpl linguist-language=Git-Config
