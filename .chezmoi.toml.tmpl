@@ -1,0 +1,10 @@
+{{- $user := env "GITHUB_USER" | default (env "USER") -}}
+{{- $url := printf "https://api.github.com/users/%s" $user -}}
+{{- $github := output "curl" "-fsS" $url | fromJson -}}
+
+[data]
+name = {{ $user | quote }}
+email = {{ printf "%v+%s@users.noreply.github.com" $github.id $user | quote }}
+
+[git]
+autoPush = true

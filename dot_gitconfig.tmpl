@@ -1,0 +1,12 @@
+[init]
+	defaultBranch = main
+
+[pull]
+	rebase = true
+
+[rebase]
+	autoStash = true
+
+[user]
+	name = {{ .name | quote }}
+	email = {{ .email | quote }}
