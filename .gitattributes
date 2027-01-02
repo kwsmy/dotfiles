@@ -1,3 +1,3 @@
-.chezmoi.toml.tmpl linguist-language=TOML
-.chezmoiignore linguist-language=Ignore-List
-dot_gitconfig.tmpl linguist-language=Git-Config
+*.tmpl linguist-language=Go-Template
+.chezmoiignore linguist-language=Go-Template
+dot_zshrc linguist-language=Shell
