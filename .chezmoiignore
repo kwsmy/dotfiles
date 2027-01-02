@@ -1,5 +1,7 @@
 README.md
 
-{{ if ne .chezmoi.username "agent" }}
-agent.sh
+{{ if eq .chezmoi.username "agent" }}
+.chezmoiscripts/local.sh
+{{ else }}
+.chezmoiscripts/agent.sh
 {{ end }}
